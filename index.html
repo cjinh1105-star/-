@@ -88,16 +88,16 @@
       .topbar-inner {
         max-width: 1180px;
         margin: 0 auto;
-        padding: 14px 20px;
+        padding: 10px 20px;
         display: flex;
         align-items: center;
         justify-content: space-between;
-        gap: 24px;
+        gap: 20px;
         flex-wrap: wrap;
       }
 
       .brand-title {
-        font-size: 18px;
+        font-size: 17px;
         font-weight: 800;
         letter-spacing: -0.02em;
         color: var(--text-primary);
@@ -107,9 +107,9 @@
       .hud-stats {
         display: flex;
         align-items: center;
-        gap: 16px;
+        gap: 12px;
         flex-wrap: wrap;
-        font-size: 14px;
+        font-size: 13.5px;
         color: var(--text-secondary);
       }
 
@@ -120,7 +120,11 @@
       .hud-value {
         font-weight: 700;
         color: var(--text-primary);
-        margin-left: 6px;
+        margin-left: 5px;
+      }
+
+      .hud-value.day {
+        color: var(--accent-amber);
       }
 
       .hud-value.wage {
@@ -134,18 +138,18 @@
       .topbar-actions {
         display: flex;
         align-items: center;
-        gap: 10px;
+        gap: 8px;
       }
 
       .btn-ghost {
-        padding: 8px 14px;
+        padding: 6px 12px;
         border-radius: var(--radius-sm);
         border: 1px solid var(--border-subtle);
         background: var(--bg-surface);
         color: var(--text-secondary);
         font-size: 13px;
         font-weight: 500;
-        min-height: 40px;
+        min-height: 36px;
         white-space: nowrap;
         transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
       }
@@ -160,61 +164,61 @@
       .app-container {
         max-width: 1180px;
         margin: 0 auto;
-        padding: 20px;
+        padding: 12px 20px;
       }
 
       /* Start / Title View */
       .title-screen {
         max-width: 780px;
-        margin: 36px auto;
+        margin: 14px auto;
         background: var(--bg-surface);
         border: 1px solid var(--border-subtle);
         border-radius: var(--radius-lg);
-        padding: 36px;
+        padding: 26px 30px;
       }
 
       .title-kicker {
         font-size: 13px;
         color: var(--accent-amber);
         font-weight: 700;
-        margin-bottom: 8px;
+        margin-bottom: 6px;
       }
 
       .title-heading {
-        font-size: clamp(26px, 4vw, 36px);
+        font-size: clamp(24px, 3.4vw, 32px);
         font-weight: 800;
         line-height: 1.25;
-        margin-bottom: 14px;
+        margin-bottom: 10px;
         text-wrap: balance;
       }
 
       .title-desc {
         color: var(--text-secondary);
-        font-size: 15px;
-        line-height: 1.7;
-        margin-bottom: 24px;
+        font-size: 14.5px;
+        line-height: 1.6;
+        margin-bottom: 18px;
       }
 
       .title-rules-preview {
         background: var(--bg-elevated);
         border: 1px solid var(--border-subtle);
         border-radius: var(--radius-md);
-        padding: 20px;
-        margin-bottom: 24px;
+        padding: 16px 18px;
+        margin-bottom: 16px;
       }
 
       .title-rules-preview h2 {
-        font-size: 15px;
+        font-size: 14.5px;
         font-weight: 700;
-        margin-bottom: 10px;
+        margin-bottom: 8px;
         color: var(--text-primary);
       }
 
       .title-rules-preview ul {
         list-style: none;
         display: grid;
-        gap: 8px;
-        font-size: 14px;
+        gap: 6px;
+        font-size: 13.5px;
         color: var(--text-secondary);
       }
 
@@ -224,11 +228,11 @@
         justify-content: space-between;
         flex-wrap: wrap;
         gap: 12px;
-        padding: 14px 16px;
+        padding: 12px 14px;
         background: rgba(11, 17, 32, 0.55);
         border: 1px solid var(--border-subtle);
         border-radius: var(--radius-md);
-        margin-bottom: 24px;
+        margin-bottom: 18px;
         font-size: 13px;
         color: var(--text-secondary);
       }
@@ -264,9 +268,9 @@
       /* ① 상단: 오늘의 근무 규칙 & 손님 제한 시간 Bar */
       .shift-top-strip {
         display: grid;
-        grid-template-columns: 1fr 290px;
-        gap: 16px;
-        margin-bottom: 18px;
+        grid-template-columns: 1fr 250px;
+        gap: 12px;
+        margin-bottom: 12px;
         align-items: stretch;
       }
 
@@ -274,7 +278,7 @@
         background: var(--bg-surface);
         border: 1px solid var(--border-subtle);
         border-radius: var(--radius-lg);
-        padding: 16px 20px;
+        padding: 11px 16px;
       }
 
       .rules-header {
@@ -282,18 +286,18 @@
         align-items: center;
         justify-content: space-between;
         gap: 12px;
-        margin-bottom: 10px;
+        margin-bottom: 6px;
         flex-wrap: wrap;
       }
 
       .rules-title {
-        font-size: 14px;
+        font-size: 13.5px;
         font-weight: 700;
         color: var(--accent-amber);
       }
 
       .rules-date {
-        font-size: 13px;
+        font-size: 12.5px;
         color: var(--text-secondary);
       }
 
@@ -301,30 +305,40 @@
         list-style: none;
         display: grid;
         grid-template-columns: repeat(3, minmax(0, 1fr));
-        gap: 12px;
-        font-size: 13px;
+        gap: 10px;
+        font-size: 12px;
         color: var(--text-secondary);
       }
 
       .rules-list li {
-        line-height: 1.5;
+        line-height: 1.4;
+      }
+
+      .rules-list li.rule-locked {
+        opacity: 0.42;
       }
 
       .rules-list strong {
         color: var(--text-primary);
         display: block;
-        margin-bottom: 2px;
+        margin-bottom: 1px;
+      }
+
+      .rule-new-mark {
+        color: var(--accent-amber);
+        font-weight: 800;
+        margin-left: 4px;
       }
 
       .timer-panel {
         background: var(--bg-surface);
         border: 1px solid var(--border-subtle);
         border-radius: var(--radius-lg);
-        padding: 16px 20px;
+        padding: 11px 16px;
         display: flex;
         flex-direction: column;
         justify-content: space-between;
-        gap: 10px;
+        gap: 6px;
       }
 
       .timer-panel.urgent {
@@ -340,7 +354,7 @@
       }
 
       .timer-label {
-        font-size: 13px;
+        font-size: 12.5px;
         font-weight: 700;
         color: var(--text-secondary);
       }
@@ -352,7 +366,7 @@
       }
 
       .timer-seconds {
-        font-size: 28px;
+        font-size: 24px;
         font-weight: 700;
         line-height: 1.1;
         color: var(--text-primary);
@@ -364,7 +378,7 @@
 
       .timer-track {
         width: 100%;
-        height: 8px;
+        height: 7px;
         background: rgba(15, 23, 42, 0.9);
         border-radius: 999px;
         overflow: hidden;
@@ -386,8 +400,8 @@
       /* Main Counter Stage */
       .counter-grid {
         display: grid;
-        grid-template-columns: 1.05fr 1fr;
-        gap: 18px;
+        grid-template-columns: 1.02fr 1fr;
+        gap: 14px;
         align-items: stretch;
       }
 
@@ -395,10 +409,10 @@
         background: var(--bg-surface);
         border: 1px solid var(--border-subtle);
         border-radius: var(--radius-lg);
-        padding: 20px;
+        padding: 15px 18px;
         display: flex;
         flex-direction: column;
-        gap: 16px;
+        gap: 11px;
       }
 
       .panel-heading-row {
@@ -406,24 +420,24 @@
         align-items: center;
         justify-content: space-between;
         gap: 12px;
-        padding-bottom: 12px;
+        padding-bottom: 8px;
         border-bottom: 1px solid var(--border-subtle);
       }
 
       .panel-heading {
-        font-size: 16px;
+        font-size: 15px;
         font-weight: 700;
       }
 
       .panel-meta {
-        font-size: 13px;
+        font-size: 12.5px;
         color: var(--text-secondary);
       }
 
-      /* Customer Portrait & Dark Fallback */
+      /* Customer Portrait & Dark Fallback (노트북 한 화면 맞춤 높이) */
       .customer-media-box {
         width: 100%;
-        aspect-ratio: 10 / 7;
+        height: clamp(165px, 28vh, 235px);
         border-radius: var(--radius-md);
         overflow: hidden;
         background: #090e1a;
@@ -435,6 +449,7 @@
         width: 100%;
         height: 100%;
         object-fit: cover;
+        object-position: center;
         display: block;
       }
 
@@ -447,13 +462,13 @@
         align-items: center;
         justify-content: center;
         text-align: center;
-        padding: 24px;
-        gap: 10px;
+        padding: 18px;
+        gap: 8px;
       }
 
       .dark-fallback-icon {
-        width: 56px;
-        height: 56px;
+        width: 48px;
+        height: 48px;
         border-radius: 50%;
         background: #1e293b;
         border: 1px solid rgba(148, 163, 184, 0.22);
@@ -464,13 +479,13 @@
       }
 
       .dark-fallback-name {
-        font-size: 17px;
+        font-size: 16px;
         font-weight: 700;
         color: #e2e8f0;
       }
 
       .dark-fallback-sub {
-        font-size: 13px;
+        font-size: 12.5px;
         color: #64748b;
       }
 
@@ -478,45 +493,48 @@
         background: var(--bg-elevated);
         border: 1px solid var(--border-subtle);
         border-radius: var(--radius-md);
-        padding: 16px;
+        padding: 11px 14px;
       }
 
       .speech-speaker {
-        font-size: 12px;
+        font-size: 11.5px;
         font-weight: 700;
         color: var(--accent-amber);
-        margin-bottom: 6px;
+        margin-bottom: 3px;
       }
 
       .speech-text {
-        font-size: 15px;
-        line-height: 1.6;
+        font-size: 14px;
+        line-height: 1.5;
         color: var(--text-primary);
       }
 
       .basket-row {
         display: flex;
-        flex-direction: column;
-        gap: 6px;
-        font-size: 13px;
+        align-items: baseline;
+        justify-content: space-between;
+        gap: 10px;
+        flex-wrap: wrap;
+        font-size: 12.5px;
         color: var(--text-secondary);
+        padding-top: 2px;
       }
 
       .basket-items {
         color: var(--text-primary);
-        font-weight: 500;
+        font-weight: 600;
       }
 
       /* Right Column: Documents Desk & Stamps */
       .desk-hint {
-        font-size: 13px;
+        font-size: 12.5px;
         color: var(--text-secondary);
       }
 
       .documents-stack {
         display: grid;
         grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: 14px;
+        gap: 12px;
         flex: 1;
       }
 
@@ -524,40 +542,40 @@
         background: var(--paper-bg);
         color: var(--paper-ink);
         border-radius: var(--radius-md);
-        padding: 16px;
+        padding: 13px 14px;
         text-align: left;
         border: 1px solid rgba(15, 23, 42, 0.14);
         box-shadow: 0 8px 20px rgba(0, 0, 0, 0.28);
         display: flex;
         flex-direction: column;
         justify-content: space-between;
-        gap: 12px;
+        gap: 10px;
         transition: transform 0.16s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.16s ease;
         position: relative;
       }
 
       .doc-card:hover {
-        transform: translateY(-3px);
-        box-shadow: 0 12px 26px rgba(0, 0, 0, 0.42);
+        transform: translateY(-2px);
+        box-shadow: 0 12px 24px rgba(0, 0, 0, 0.42);
       }
 
       .doc-card-top {
         display: flex;
         align-items: center;
         justify-content: space-between;
-        gap: 8px;
-        padding-bottom: 8px;
+        gap: 6px;
+        padding-bottom: 6px;
         border-bottom: 1px dashed rgba(30, 41, 59, 0.25);
       }
 
       .doc-type {
-        font-size: 13px;
+        font-size: 12.5px;
         font-weight: 800;
         color: #0f172a;
       }
 
       .doc-zoom-cue {
-        font-size: 12px;
+        font-size: 11.5px;
         font-weight: 700;
         color: #0369a1;
         display: inline-flex;
@@ -568,16 +586,16 @@
 
       .doc-preview-lines {
         display: grid;
-        gap: 7px;
-        font-size: 12.5px;
+        gap: 5px;
+        font-size: 12px;
       }
 
       .doc-line {
         display: flex;
         justify-content: space-between;
-        gap: 8px;
+        gap: 6px;
         border-bottom: 1px solid rgba(30, 41, 59, 0.08);
-        padding-bottom: 4px;
+        padding-bottom: 3px;
       }
 
       .doc-line-label {
@@ -593,30 +611,30 @@
       }
 
       .doc-footer-note {
-        font-size: 11.5px;
+        font-size: 11px;
         color: #475569;
-        padding-top: 4px;
+        padding-top: 2px;
       }
 
       /* Decision Buttons */
       .decision-bar {
         display: grid;
         grid-template-columns: 1fr 1fr;
-        gap: 12px;
+        gap: 10px;
         margin-top: auto;
-        padding-top: 6px;
+        padding-top: 4px;
       }
 
       .btn-stamp {
-        min-height: 52px;
+        min-height: 46px;
         border-radius: var(--radius-md);
-        font-size: 16px;
+        font-size: 15px;
         font-weight: 800;
         display: inline-flex;
         align-items: center;
         justify-content: center;
         gap: 8px;
-        padding: 12px 18px;
+        padding: 10px 16px;
         white-space: nowrap;
         transition: transform 0.14s cubic-bezier(0.16, 1, 0.3, 1), filter 0.14s ease;
       }
@@ -846,60 +864,76 @@
         text-align: left;
       }
 
-      /* End-of-Shift Summary */
+      /* End-of-Day & Final Summary */
       .summary-screen {
-        max-width: 680px;
-        margin: 28px auto;
+        max-width: 720px;
+        margin: 12px auto;
         background: var(--bg-surface);
         border: 1px solid var(--border-subtle);
         border-radius: var(--radius-lg);
-        padding: 32px;
+        padding: 24px 28px;
       }
 
       .summary-rank {
-        font-size: 14px;
+        font-size: 13.5px;
         font-weight: 700;
         color: var(--accent-amber);
-        margin-bottom: 6px;
+        margin-bottom: 4px;
       }
 
       .summary-title {
-        font-size: 28px;
+        font-size: 24px;
         font-weight: 800;
-        margin-bottom: 20px;
+        margin-bottom: 14px;
       }
 
       .summary-grid {
         display: grid;
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: 12px;
-        margin-bottom: 22px;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 10px;
+        margin-bottom: 14px;
       }
 
       .summary-stat {
         background: var(--bg-elevated);
         border: 1px solid var(--border-subtle);
         border-radius: var(--radius-md);
-        padding: 16px;
+        padding: 12px 14px;
       }
 
       .summary-stat-label {
-        font-size: 13px;
+        font-size: 12px;
         color: var(--text-secondary);
-        margin-bottom: 6px;
+        margin-bottom: 4px;
       }
 
       .summary-stat-val {
-        font-size: 22px;
+        font-size: 18px;
         font-weight: 800;
+      }
+
+      .next-rule-banner {
+        background: rgba(245, 158, 11, 0.1);
+        border: 1px solid rgba(245, 158, 11, 0.35);
+        border-radius: var(--radius-md);
+        padding: 12px 14px;
+        margin-bottom: 14px;
+        font-size: 13.5px;
+        color: var(--text-primary);
+      }
+
+      .next-rule-banner strong {
+        color: var(--accent-amber);
+        display: block;
+        margin-bottom: 2px;
       }
 
       .summary-log {
         list-style: none;
         display: grid;
-        gap: 8px;
-        margin-bottom: 24px;
-        max-height: 240px;
+        gap: 6px;
+        margin-bottom: 18px;
+        max-height: 175px;
         overflow-y: auto;
       }
 
@@ -908,11 +942,11 @@
         justify-content: space-between;
         align-items: center;
         gap: 12px;
-        padding: 10px 14px;
+        padding: 8px 12px;
         background: rgba(11, 17, 32, 0.55);
         border: 1px solid var(--border-subtle);
         border-radius: var(--radius-sm);
-        font-size: 13.5px;
+        font-size: 13px;
       }
 
       .log-ok {
@@ -925,6 +959,37 @@
         font-weight: 700;
       }
 
+      /* ② 정답·오답 화면 테두리 빛 연출 */
+      .screen-flash-overlay {
+        position: fixed;
+        inset: 0;
+        pointer-events: none;
+        z-index: 80;
+        opacity: 0;
+      }
+
+      .screen-flash-overlay.flash-correct {
+        box-shadow: inset 0 0 65px 14px rgba(16, 185, 129, 0.78);
+        animation: edgeGlowPulse 0.7s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+      }
+
+      .screen-flash-overlay.flash-wrong {
+        box-shadow: inset 0 0 70px 16px rgba(239, 68, 68, 0.85);
+        animation: edgeGlowPulse 0.7s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+      }
+
+      @keyframes edgeGlowPulse {
+        0% {
+          opacity: 0;
+        }
+        18% {
+          opacity: 1;
+        }
+        100% {
+          opacity: 0;
+        }
+      }
+
       @media (max-width: 960px) {
         .shift-top-strip {
           grid-template-columns: 1fr;
@@ -934,6 +999,13 @@
         }
         .counter-grid {
           grid-template-columns: 1fr;
+        }
+        .customer-media-box {
+          height: auto;
+          aspect-ratio: 10 / 7;
+        }
+        .summary-grid {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
         }
       }
 
@@ -946,7 +1018,7 @@
         }
         .title-screen,
         .summary-screen {
-          padding: 22px;
+          padding: 20px;
         }
       }
 
@@ -955,17 +1027,26 @@
           transition: none !important;
           animation: none !important;
         }
+        .screen-flash-overlay.flash-correct,
+        .screen-flash-overlay.flash-wrong {
+          opacity: 0.75;
+        }
       }
     </style>
   </head>
   <body>
+    <!-- ② 정답·오답 화면 테두리 빛 연출 오버레이 -->
+    <div id="screen-flash-overlay" class="screen-flash-overlay" aria-hidden="true"></div>
+
     <!-- Top Header HUD -->
     <header class="topbar">
       <div class="topbar-inner">
         <div class="brand-title">심야 편의점 24시</div>
 
         <div id="hud-stats" class="hud-stats hidden" aria-live="polite">
-          <span>손님<strong id="hud-progress" class="hud-value tabular">1 / 8</strong></span>
+          <span>일차<strong id="hud-day" class="hud-value day tabular">Day 1 / 3</strong></span>
+          <span class="hud-sep" aria-hidden="true">·</span>
+          <span>손님<strong id="hud-progress" class="hud-value tabular">1 / 2</strong></span>
           <span class="hud-sep" aria-hidden="true">·</span>
           <span>현재 시급<strong id="hud-wage" class="hud-value wage tabular">10,030원</strong></span>
           <span class="hud-sep" aria-hidden="true">·</span>
@@ -982,30 +1063,29 @@
     <main class="app-container">
       <!-- Title Screen -->
       <section id="screen-title" class="title-screen">
-        <div class="title-kicker">야간 알바 근무 교대</div>
+        <div class="title-kicker">3일 야간 알바 근무 챌린지</div>
         <h1 class="title-heading">서류 속 모순을 잡아내는 심야 편의점 카운터</h1>
         <p class="title-desc">
-          새벽 시간대 편의점 카운터에는 미성년자, 만료된 쿠폰, 날짜가 지난 영수증, 타인 신분증을 내미는
-          진상 손님들이 끊이지 않습니다. 손님의 말과 서류를 대조해 <strong>승인</strong> 또는 <strong>거절</strong>을
-          판정하세요. 맞히면 시급이 500원 오르고, 틀리거나 시간이 초과되면 1,500원 벌금이 부과됩니다.
+          Day 1부터 Day 3까지 매일 근무 규칙이 1개씩 늘어납니다. 손님의 말과 서류를 대조해 <strong>승인</strong> 또는
+          <strong>거절</strong>을 판정하세요. 맞히면 시급이 500원 오르고, 틀리거나 시간이 초과되면 1,500원 벌금이 부과됩니다.
         </p>
 
         <div class="title-rules-preview">
-          <h2>오늘의 근무 규칙 미리보기 (기준일: 2026-12-03)</h2>
+          <h2>일차별 근무 규칙 해금 순서 (기준일: 2026-12-03)</h2>
           <ul>
-            <li>1. <strong>성인 인증:</strong> 주류·담배는 2007년 12월 3일 이전 출생자(만 19세 이상) 본인에게만 판매 가능</li>
-            <li>2. <strong>기한 준수:</strong> 쿠폰·신분증 유효기간 만료 불가, 환불은 구매 후 7일 이내(2026-11-26 이후)만 가능</li>
-            <li>3. <strong>정보 일치:</strong> 손님 외모·말·서류(이름, 품목, 번호)가 모두 일치할 때만 승인</li>
+            <li><strong>Day 1 · 규칙 1개:</strong> 주류·담배는 2007년 12월 3일 이전 출생자(만 19세+) 본인에게만 판매 가능</li>
+            <li><strong>Day 2 · 규칙 +1개 추가:</strong> 쿠폰·신분증 만료 불가, 환불은 구매 후 7일 이내(2026-11-26 이후)만 가능</li>
+            <li><strong>Day 3 · 규칙 +1개 추가:</strong> 손님 외모·말과 서류(이름, 사진, 품목, 연락처)가 모두 일치할 때만 승인</li>
           </ul>
         </div>
 
         <div class="record-strip">
-          <span>최고 달성 시급: <strong id="record-best-wage" class="tabular">기록 없음</strong> · 누적 근무: <strong id="record-shifts" class="tabular">0회</strong></span>
+          <span>최고 달성 시급: <strong id="record-best-wage" class="tabular">기록 없음</strong> · 3일 완주: <strong id="record-shifts" class="tabular">0회</strong></span>
           <button id="btn-clear-record" type="button" class="btn-ghost">기록 초기화</button>
         </div>
 
         <div class="title-cta-row">
-          <button id="btn-start" type="button" class="btn-primary">야간 근무 시작하기</button>
+          <button id="btn-start" type="button" class="btn-primary">Day 1 야간 근무 시작하기</button>
         </div>
       </section>
 
@@ -1015,14 +1095,10 @@
         <div class="shift-top-strip">
           <div class="rules-panel">
             <div class="rules-header">
-              <div class="rules-title">오늘의 근무 규칙</div>
+              <div id="rules-title" class="rules-title">오늘의 근무 규칙 · Day 1</div>
               <div class="rules-date tabular">오늘 날짜: 2026-12-03</div>
             </div>
-            <ul class="rules-list">
-              <li><strong>1. 주류·담배 성인 확인</strong>2007-12-03 이전 출생(만 19세+) 본인만 구매 가능</li>
-              <li><strong>2. 유효기간·환불 기한</strong>쿠폰/신분증 만료 불가 · 환불은 7일 이내(11-26 이후)</li>
-              <li><strong>3. 진술·서류 교차 검증</strong>이름, 사진, 품목, 연락처 모순 시 즉시 거절</li>
-            </ul>
+            <ul id="rules-list" class="rules-list"></ul>
           </div>
 
           <div id="timer-panel" class="timer-panel" aria-live="polite">
@@ -1083,34 +1159,37 @@
         </div>
       </section>
 
-      <!-- Shift End Summary Screen -->
+      <!-- Day & Final Shift Summary Screen -->
       <section id="screen-summary" class="summary-screen hidden">
-        <div id="summary-rank" class="summary-rank">근무 평가</div>
-        <h2 class="summary-title">오늘 야간 근무 정산 완료</h2>
+        <div id="summary-rank" class="summary-rank">일차 정산</div>
+        <h2 id="summary-title" class="summary-title">Day 1 야간 근무 정산 완료</h2>
 
         <div class="summary-grid">
           <div class="summary-stat">
-            <div class="summary-stat-label">최종 달성 시급</div>
+            <div class="summary-stat-label">현재 시급</div>
             <div id="sum-wage" class="summary-stat-val tabular" style="color: var(--accent-emerald);">10,030원</div>
           </div>
           <div class="summary-stat">
-            <div class="summary-stat-label">총 누적 벌금</div>
+            <div class="summary-stat-label">누적 벌금</div>
             <div id="sum-penalty" class="summary-stat-val tabular" style="color: var(--accent-red);">0원</div>
           </div>
           <div class="summary-stat">
-            <div class="summary-stat-label">정산 수령 기준액 (시급 - 벌금)</div>
+            <div class="summary-stat-label">정산 수령액 (시급 - 벌금)</div>
             <div id="sum-net" class="summary-stat-val tabular" style="color: var(--accent-amber);">10,030원</div>
           </div>
           <div class="summary-stat">
             <div class="summary-stat-label">판정 정확도</div>
-            <div id="sum-accuracy" class="summary-stat-val tabular">0 / 8 (0%)</div>
+            <div id="sum-accuracy" class="summary-stat-val tabular">0 / 2 (0%)</div>
           </div>
         </div>
+
+        <div id="next-rule-banner" class="next-rule-banner hidden"></div>
 
         <ul id="summary-log" class="summary-log"></ul>
 
         <div class="title-cta-row">
-          <button id="btn-restart" type="button" class="btn-primary">다시 출근하기</button>
+          <button id="btn-next-day" type="button" class="btn-primary">Day 2 근무 시작하기</button>
+          <button id="btn-restart" type="button" class="btn-primary hidden">Day 1부터 다시 출근하기</button>
           <button id="btn-summary-home" type="button" class="btn-ghost">첫 화면으로</button>
         </div>
       </section>
@@ -1702,7 +1781,43 @@
       ];
 
       /* =====================================================================
-         게임 상태 & 상수 (1단계 판정·시급 계산 유지)
+         ① Day 1~3 일차별 규칙 & 배정 (기존 CASES/판정/규칙/ASSETS 유지)
+         ===================================================================== */
+      const RULES_CATALOG = [
+        {
+          title: "1. 주류·담배 성인 확인",
+          desc: "2007-12-03 이전 출생(만 19세+) 본인만 구매 가능"
+        },
+        {
+          title: "2. 유효기간·환불 기한",
+          desc: "쿠폰/신분증 만료 불가 · 환불은 7일 이내(11-26 이후)"
+        },
+        {
+          title: "3. 진술·서류 교차 검증",
+          desc: "이름, 사진, 품목, 연락처 모순 시 즉시 거절"
+        }
+      ];
+
+      const DAY_PLANS = {
+        1: {
+          title: "Day 1 · 수습 야간 근무",
+          ruleCount: 1,
+          caseIds: ["c1", "c5"]
+        },
+        2: {
+          title: "Day 2 · 심야 연장 근무",
+          ruleCount: 2,
+          caseIds: ["c2", "c3", "c6"]
+        },
+        3: {
+          title: "Day 3 · 최종 점검 근무",
+          ruleCount: 3,
+          caseIds: ["c4", "c7", "c8"]
+        }
+      };
+
+      /* =====================================================================
+         게임 상태 & 상수 (기존 판정·시급 계산 유지)
          ===================================================================== */
       const BASE_WAGE = 10030;
       const WAGE_BONUS = 500;
@@ -1711,12 +1826,15 @@
 
       const state = {
         phase: "TITLE", // TITLE | PLAYING | RESULT | SUMMARY
+        day: 1,
         deck: [],
         index: 0,
         wage: BASE_WAGE,
         penalty: 0,
         correctCount: 0,
-        logs: [],
+        totalServed: 0,
+        dayLogs: [],
+        allLogs: [],
         timeLeft: 25,
         timeMax: 25,
         timerId: null,
@@ -1726,7 +1844,7 @@
       };
 
       /* =====================================================================
-         Web Audio API 심야 편의점 효과음 (외부 파일 불필요)
+         ② Web Audio API 짧은 효과음 & 화면 테두리 빛 연출
          ===================================================================== */
       let audioCtx = null;
       function playTone(freq, duration, type = "sine", gainVal = 0.08, delay = 0) {
@@ -1756,18 +1874,37 @@
       }
 
       function playDoorChime() {
-        playTone(659.25, 0.16, "triangle", 0.07, 0);
-        playTone(523.25, 0.24, "triangle", 0.07, 0.14);
+        playTone(659.25, 0.14, "triangle", 0.06, 0);
+        playTone(523.25, 0.2, "triangle", 0.06, 0.12);
       }
 
       function playCorrectChime() {
-        playTone(587.33, 0.12, "sine", 0.08, 0);
-        playTone(880, 0.22, "sine", 0.09, 0.1);
+        playTone(587.33, 0.1, "sine", 0.08, 0);
+        playTone(880, 0.2, "sine", 0.09, 0.09);
       }
 
       function playWrongBuzz() {
-        playTone(190, 0.18, "sawtooth", 0.06, 0);
-        playTone(150, 0.24, "sawtooth", 0.06, 0.16);
+        playTone(190, 0.15, "sawtooth", 0.06, 0);
+        playTone(145, 0.22, "sawtooth", 0.06, 0.14);
+      }
+
+      function playDayClearChime() {
+        playTone(523.25, 0.12, "triangle", 0.07, 0);
+        playTone(659.25, 0.12, "triangle", 0.07, 0.11);
+        playTone(783.99, 0.22, "triangle", 0.08, 0.22);
+      }
+
+      let flashResetId = null;
+      function triggerEdgeFlash(isCorrect) {
+        const overlay = document.getElementById("screen-flash-overlay");
+        if (!overlay) return;
+        overlay.classList.remove("flash-correct", "flash-wrong");
+        void overlay.offsetWidth;
+        overlay.classList.add(isCorrect ? "flash-correct" : "flash-wrong");
+        if (flashResetId !== null) clearTimeout(flashResetId);
+        flashResetId = setTimeout(() => {
+          overlay.classList.remove("flash-correct", "flash-wrong");
+        }, 720);
       }
 
       /* =====================================================================
@@ -1876,11 +2013,33 @@
       }
 
       function updateHUD() {
-        const total = state.deck.length || CASES.length;
+        const total = state.deck.length || 1;
         const currentNum = Math.min(state.index + 1, total);
+        document.getElementById("hud-day").textContent = `Day ${state.day} / 3`;
         document.getElementById("hud-progress").textContent = `${currentNum} / ${total}`;
         document.getElementById("hud-wage").textContent = formatWon(state.wage);
         document.getElementById("hud-penalty").textContent = formatWon(state.penalty);
+      }
+
+      function renderRulesForDay(dayNum) {
+        const plan = DAY_PLANS[dayNum] || DAY_PLANS[1];
+        document.getElementById("rules-title").textContent = `오늘의 근무 규칙 · Day ${dayNum} (${plan.ruleCount}개 적용)`;
+        const listEl = document.getElementById("rules-list");
+        listEl.innerHTML = "";
+
+        RULES_CATALOG.forEach((rule, idx) => {
+          const li = document.createElement("li");
+          const unlocked = idx < plan.ruleCount;
+          const isNew = dayNum > 1 && idx === plan.ruleCount - 1;
+          if (!unlocked) {
+            li.className = "rule-locked";
+            li.innerHTML = `<strong>${idx + 1}. 추후 해금 규칙</strong>Day ${idx + 1} 출근 시 공개됩니다`;
+          } else {
+            const newMark = isNew ? `<span class="rule-new-mark">NEW</span>` : "";
+            li.innerHTML = `<strong>${rule.title}${newMark}</strong>${rule.desc}`;
+          }
+          listEl.appendChild(li);
+        });
       }
 
       /* =====================================================================
@@ -2074,6 +2233,8 @@
         const item = state.deck[state.index];
         const isCorrect = !isTimeout && approved === item.shouldApprove;
 
+        triggerEdgeFlash(isCorrect);
+
         if (isCorrect) {
           state.wage += WAGE_BONUS;
           state.correctCount += 1;
@@ -2083,13 +2244,16 @@
           playWrongBuzz();
         }
 
-        state.logs.push({
+        const logEntry = {
+          day: state.day,
           name: item.name,
           requestType: item.requestType,
           correct: isCorrect,
           timeout: isTimeout,
           expected: item.shouldApprove ? "승인" : "거절"
-        });
+        };
+        state.dayLogs.push(logEntry);
+        state.allLogs.push(logEntry);
 
         updateHUD();
 
@@ -2119,7 +2283,7 @@
         }
 
         nextBtn.textContent =
-          state.index >= state.deck.length - 1 ? "오늘 근무 정산하기 [Enter]" : "다음 손님 받기 [Enter]";
+          state.index >= state.deck.length - 1 ? `Day ${state.day} 정산 보기 [Enter]` : "다음 손님 받기 [Enter]";
 
         document.getElementById("result-modal").classList.remove("hidden");
       }
@@ -2127,39 +2291,63 @@
       function goToNextCustomer() {
         document.getElementById("result-modal").classList.add("hidden");
         if (state.index >= state.deck.length - 1) {
-          finishShift();
+          finishDay();
         } else {
           state.index += 1;
           renderCurrentCustomer();
         }
       }
 
-      function finishShift() {
+      function finishDay() {
         stopTimer();
         state.phase = "SUMMARY";
+        playDayClearChime();
         showScreen("screen-summary");
 
-        const total = state.deck.length;
-        const pct = Math.round((state.correctCount / total) * 100);
+        const isFinalDay = state.day >= 3;
+        const targetLogs = isFinalDay ? state.allLogs : state.dayLogs;
+        const total = targetLogs.length;
+        const rightInView = targetLogs.filter((l) => l.correct).length;
+        const pct = total > 0 ? Math.round((rightInView / total) * 100) : 0;
         const net = state.wage - state.penalty;
 
-        saveRecord(state.wage);
+        const nextBanner = document.getElementById("next-rule-banner");
+        const nextDayBtn = document.getElementById("btn-next-day");
+        const restartBtn = document.getElementById("btn-restart");
 
-        let rankText = "수습 알바생";
-        if (pct === 100) rankText = "전설의 심야 점장감";
-        else if (pct >= 75) rankText = "믿음직한 야간 에이스";
-        else if (pct >= 50) rankText = "평범한 심야 알바생";
-        else rankText = "진상에게 휘둘린 알바생";
+        if (isFinalDay) {
+          saveRecord(state.wage);
+          let rankText = "수습 알바생";
+          if (pct === 100) rankText = "전설의 심야 점장감";
+          else if (pct >= 75) rankText = "믿음직한 야간 에이스";
+          else if (pct >= 50) rankText = "평범한 심야 알바생";
+          else rankText = "진상에게 휘둘린 알바생";
 
-        document.getElementById("summary-rank").textContent = rankText;
+          document.getElementById("summary-rank").textContent = `3일 완주 최종 평가 · ${rankText}`;
+          document.getElementById("summary-title").textContent = "Day 1~3 전체 야간 근무 최종 정산";
+          nextBanner.classList.add("hidden");
+          nextDayBtn.classList.add("hidden");
+          restartBtn.classList.remove("hidden");
+        } else {
+          const nextDay = state.day + 1;
+          const addedRule = RULES_CATALOG[nextDay - 1];
+          document.getElementById("summary-rank").textContent = `Day ${state.day} / 3 정산 완료`;
+          document.getElementById("summary-title").textContent = `Day ${state.day} 야간 근무 정산표`;
+          nextBanner.innerHTML = `<strong>내일(Day ${nextDay}) 추가되는 새 규칙</strong>${addedRule.title} — ${addedRule.desc}`;
+          nextBanner.classList.remove("hidden");
+          nextDayBtn.textContent = `Day ${nextDay} 근무 시작하기`;
+          nextDayBtn.classList.remove("hidden");
+          restartBtn.classList.add("hidden");
+        }
+
         document.getElementById("sum-wage").textContent = formatWon(state.wage);
         document.getElementById("sum-penalty").textContent = formatWon(state.penalty);
         document.getElementById("sum-net").textContent = formatWon(net);
-        document.getElementById("sum-accuracy").textContent = `${state.correctCount} / ${total} (${pct}%)`;
+        document.getElementById("sum-accuracy").textContent = `${rightInView} / ${total} (${pct}%)`;
 
         const logList = document.getElementById("summary-log");
         logList.innerHTML = "";
-        state.logs.forEach((entry, idx) => {
+        targetLogs.forEach((entry, idx) => {
           const li = document.createElement("li");
           const statusLabel = entry.timeout
             ? "시간 초과 (-1,500원)"
@@ -2167,23 +2355,36 @@
             ? `정답 · ${entry.expected} (+500원)`
             : `오답 · 정답 ${entry.expected} (-1,500원)`;
           li.innerHTML = `
-            <span>${idx + 1}. ${entry.name} (${entry.requestType})</span>
+            <span>[Day ${entry.day}] ${idx + 1}. ${entry.name} (${entry.requestType})</span>
             <span class="${entry.correct ? "log-ok" : "log-fail"}">${statusLabel}</span>
           `;
           logList.appendChild(li);
         });
       }
 
+      function startDay(dayNum) {
+        stopTimer();
+        state.day = dayNum;
+        const plan = DAY_PLANS[dayNum] || DAY_PLANS[1];
+        const dayCases = plan.caseIds
+          .map((id) => CASES.find((c) => c.id === id))
+          .filter(Boolean);
+        state.deck = shuffleCases(dayCases);
+        state.index = 0;
+        state.dayLogs = [];
+        renderRulesForDay(dayNum);
+        showScreen("screen-game");
+        renderCurrentCustomer();
+      }
+
       function startShift() {
         stopTimer();
-        state.deck = shuffleCases(CASES);
-        state.index = 0;
         state.wage = BASE_WAGE;
         state.penalty = 0;
         state.correctCount = 0;
-        state.logs = [];
-        showScreen("screen-game");
-        renderCurrentCustomer();
+        state.totalServed = 0;
+        state.allLogs = [];
+        startDay(1);
       }
 
       function goHome() {
@@ -2200,6 +2401,7 @@
          ===================================================================== */
       document.getElementById("btn-start").addEventListener("click", startShift);
       document.getElementById("btn-restart").addEventListener("click", startShift);
+      document.getElementById("btn-next-day").addEventListener("click", () => startDay(state.day + 1));
       document.getElementById("btn-home").addEventListener("click", goHome);
       document.getElementById("btn-summary-home").addEventListener("click", goHome);
 
